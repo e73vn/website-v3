@@ -1,0 +1,23 @@
+
+body {
+    background: #ffffff;
+    color: #222222;
+    font-family: Georgia, serif;
+    font-size: 14px;
+}
+
+.container {
+    display: flex;
+    max-width: 900px;
+    margin: 40px auto;
+    gap: 25px;
+}
+
+.sidebar {
+    width: 180px;
+    flex-shrink: 0;
+}
+
+main {
+    flex: 1;
+}
