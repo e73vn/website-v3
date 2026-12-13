@@ -82,7 +82,7 @@ hr {
 
 table {
     width: 100%;
-    border-collapse: collapse;
+    border-collapse: separate;
 }
 th, td {
     padding: 10px 15px;
